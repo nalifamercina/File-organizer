@@ -1,0 +1,12 @@
+2025-08-16 07:10:34,729 - INFO - Creating directory: test_files/Images
+2025-08-16 07:10:34,729 - INFO - Moving test_files/photo.jpg → test_files/Images/photo.jpg
+2025-08-16 07:10:34,730 - INFO - Creating directory: test_files/Audio
+2025-08-16 07:10:34,730 - INFO - Moving test_files/song.mp3 → test_files/Audio/song.mp3
+2025-08-16 07:10:34,730 - INFO - Creating directory: test_files/Python_Code
+2025-08-16 07:10:34,730 - INFO - Moving test_files/script.py → test_files/Python_Code/script.py
+2025-08-16 07:10:34,730 - INFO - Creating directory: test_files/Documents
+2025-08-16 07:10:34,731 - INFO - Moving test_files/report.txt → test_files/Documents/report.txt
+2025-08-16 07:10:34,731 - INFO - Summary - Files moved: 4, Errors: 0
+2025-08-16 07:19:17,246 - INFO - Summary - Files moved: 0, Errors: 0
+2025-08-16 07:20:11,416 - INFO - Summary - Files moved: 0, Errors: 0
+2025-08-16 07:26:20,521 - INFO - Summary - Files moved: 0, Errors: 0
